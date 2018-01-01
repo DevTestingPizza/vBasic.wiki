@@ -1,5 +1,5 @@
 # Welcome to the vBasic Installation Guide!
-This guide only covers versions between v2.0 and v2.3.
+### This guide only covers versions between v2.0 and v2.3.
 For version 3.0.1 and up, checkout the second wiki page.
 
 # Instructions
