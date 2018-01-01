@@ -1,5 +1,6 @@
 # Welcome to the vBasic Installation Guide!
-This only explains the installation for version 2.0 and up!
+This guide only covers versions between v2.0 and v2.3.
+For version 3.0.1 and up, checkout the second wiki page.
 
 # Instructions
 1. Download the files by going to the [latest releases](https://github.com/TomGrobbe/vBasic/releases) page.
